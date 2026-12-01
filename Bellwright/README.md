@@ -1,26 +1,56 @@
 # 🇧🇬 Bellwright — български превод
 
-Общностен превод от **johnkill34** с 28 880 записа за менюта, задачи, диалози и игрови описания. Пакетът е подготвен по английския ресурс от Steam build **24840601** и е проверен по файловете. Работата му в самата игра предстои да се потвърди.
+Пълна българска локализация на Bellwright от **johnkill34**. Изданието включва **28 880 записа** за менюта, настройки, задачи, диалози, кодекс, предмети и игрови известия.
 
-## ⬇️ Изтегляне
+**Автоматичната инсталация и зареждането на превода са потвърдени в Steam версията за Windows.** Преводът е изграден върху английския езиков ресурс от Steam build **24840601**.
 
-[**Bellwright BG — BAT пакет за Windows**](Bellwright-BG-BAT.zip)
+[**⬇️ Изтегли българския превод за Windows**](https://github.com/johnkill34/Bulgarian-Game-Translations/raw/refs/heads/main/Bellwright/Bellwright-BG-BAT.zip)
 
-## 🛠️ Инсталиране
+## Инсталиране
 
 1. Стартирайте Bellwright поне веднъж през Steam и затворете играта.
-2. Изтеглете ZIP файла и разархивирайте цялото му съдържание в една папка.
-3. Стартирайте **Install-BellwrightBG.bat**. Инсталаторът търси Steam инсталацията. Ако поиска път, посочете основната папка на играта, в която се намира подпапката `Bellwright\Content\Paks`.
-4. След съобщението **Installed. Start Bellwright.** пуснете играта през Steam.
+2. Изтеглете ZIP файла и разархивирайте цялото му съдържание.
+3. Стартирайте `Install-BellwrightBG.bat`. Инсталаторът открива играта автоматично. Ако поиска път, посочете папката на играта, в която се намира `Bellwright\Content\Paks`.
+4. При съобщение `Installed. Start Bellwright.` стартирайте играта през Steam.
 
-При грешка оставете прозореца отворен и запишете показаното съобщение. Ако има друга локализация на същия път, инсталаторът ще съобщи за нея.
+За премахване затворете играта и стартирайте `Remove-BellwrightBG.bat`. Скриптът премахва инсталирания езиков ресурс и възстановява предишната езикова настройка.
 
-## ↩️ Премахване
+## Снимки от играта
 
-Затворете играта и стартирайте **Remove-BellwrightBG.bat** от разархивираната папка. Инсталаторът премахва ресурса, който е добавил, и възстановява предишния запис за езика.
+Натиснете върху снимка, за да я отворите в по-голям размер.
 
-## 💬 Обратна връзка
+### Меню и настройки
 
-При грешка или прекалено дълъг надпис посочете версията на играта, мястото и по възможност приложете снимка. [Докладвайте в Issues](https://github.com/johnkill34/Bulgarian-Game-Translations/issues).
+<a href="screenshots/bellwright-03.jpg"><img src="screenshots/bellwright-03.jpg" alt="Меню и настройки — Bellwright на български" width="31%"></a>
+<a href="screenshots/bellwright-01.jpg"><img src="screenshots/bellwright-01.jpg" alt="Меню и настройки — Bellwright на български" width="31%"></a>
+<a href="screenshots/bellwright-02.jpg"><img src="screenshots/bellwright-02.jpg" alt="Меню и настройки — Bellwright на български" width="31%"></a>
+<a href="screenshots/bellwright-04.jpg"><img src="screenshots/bellwright-04.jpg" alt="Меню и настройки — Bellwright на български" width="31%"></a>
+<a href="screenshots/bellwright-05.jpg"><img src="screenshots/bellwright-05.jpg" alt="Меню и настройки — Bellwright на български" width="31%"></a>
+<a href="screenshots/bellwright-06.jpg"><img src="screenshots/bellwright-06.jpg" alt="Меню и настройки — Bellwright на български" width="31%"></a>
+<a href="screenshots/bellwright-07.jpg"><img src="screenshots/bellwright-07.jpg" alt="Меню и настройки — Bellwright на български" width="31%"></a>
+<a href="screenshots/bellwright-08.jpg"><img src="screenshots/bellwright-08.jpg" alt="Меню и настройки — Bellwright на български" width="31%"></a>
+<a href="screenshots/bellwright-09.jpg"><img src="screenshots/bellwright-09.jpg" alt="Меню и настройки — Bellwright на български" width="31%"></a>
+
+### Кодекс и управление
+
+<a href="screenshots/bellwright-10.jpg"><img src="screenshots/bellwright-10.jpg" alt="Кодекс и управление — Bellwright на български" width="31%"></a>
+<a href="screenshots/bellwright-11.jpg"><img src="screenshots/bellwright-11.jpg" alt="Кодекс и управление — Bellwright на български" width="31%"></a>
+<a href="screenshots/bellwright-12.jpg"><img src="screenshots/bellwright-12.jpg" alt="Кодекс и управление — Bellwright на български" width="31%"></a>
+<a href="screenshots/bellwright-13.jpg"><img src="screenshots/bellwright-13.jpg" alt="Кодекс и управление — Bellwright на български" width="31%"></a>
+<a href="screenshots/bellwright-14.jpg"><img src="screenshots/bellwright-14.jpg" alt="Кодекс и управление — Bellwright на български" width="31%"></a>
+<a href="screenshots/bellwright-15.jpg"><img src="screenshots/bellwright-15.jpg" alt="Кодекс и управление — Bellwright на български" width="31%"></a>
+<a href="screenshots/bellwright-16.jpg"><img src="screenshots/bellwright-16.jpg" alt="Кодекс и управление — Bellwright на български" width="31%"></a>
+<a href="screenshots/bellwright-17.jpg"><img src="screenshots/bellwright-17.jpg" alt="Кодекс и управление — Bellwright на български" width="31%"></a>
+
+### Технологии и екипировка
+
+<a href="screenshots/bellwright-18.jpg"><img src="screenshots/bellwright-18.jpg" alt="Технологии и екипировка — Bellwright на български" width="31%"></a>
+<a href="screenshots/bellwright-19.jpg"><img src="screenshots/bellwright-19.jpg" alt="Технологии и екипировка — Bellwright на български" width="31%"></a>
+<a href="screenshots/bellwright-20.jpg"><img src="screenshots/bellwright-20.jpg" alt="Технологии и екипировка — Bellwright на български" width="31%"></a>
+<a href="screenshots/bellwright-21.jpg"><img src="screenshots/bellwright-21.jpg" alt="Технологии и екипировка — Bellwright на български" width="31%"></a>
+
+## Обратна връзка
+
+За сигнал посочете версията на играта, екрана или задачата и приложете снимка. [GitHub Issues](https://github.com/johnkill34/Bulgarian-Game-Translations/issues)
 
 [YouTube](https://www.youtube.com/@johnkill34) · [Patreon](https://www.patreon.com/c/u793271)

@@ -11,7 +11,7 @@
 | **Football Manager 27** | [Български превод, снимки и инсталация](Football-Manager-27/README.md) | 🛠️ Активна редакция и тестове |
 | **Europa Universalis IV** | [Основен (Ironman) и Extended — Steam Workshop, инструкции](Europa-Universalis-IV/README.md) | ✅ Публикувани Steam модове |
 | **ICARUS** | [Български превод v1.0 — инсталатор и инструкции](ICARUS/README.md) | ✅ Първа версия v1.0 |
-| **Bellwright** | [Български превод — BAT пакет и инструкции](Bellwright/README.md) | 🛠️ Подготвена версия за Windows |
+| **Bellwright** | [Български превод — инсталация и снимки](Bellwright/README.md) | ✅ Завършен превод за Windows |
 
 ## 🏆 Football Manager 27 — голям български локализационен проект
 
